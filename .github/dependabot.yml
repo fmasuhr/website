@@ -30,3 +30,7 @@ updates:
       default-days: 7
     assignees:
       - fmasuhr
+    groups:
+      stylelint:
+        patterns:
+          - "stylelint*"
