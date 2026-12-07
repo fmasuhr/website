@@ -6,6 +6,13 @@ Personal website of Fionn Masuhr
 
 ### Dependencies
 
+The Ruby and Node.js versions are pinned in `.ruby-version` and
+`.node-version`. With [mise](https://mise.jdx.dev), install them with
+
+```sh
+mise install
+```
+
 Install dependencies via [Bundler](https://bundler.io)
 
 ```sh
